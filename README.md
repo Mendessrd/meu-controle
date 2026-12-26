@@ -59,7 +59,3 @@ Projeto em desenvolvimento e aprimoramento contínuo.
 **Levi Mendes Rodrigues**
 
 - GitHub: [@Mendessrd](https://github.com/Mendessrd)
-
----
-
-Se este projeto foi útil ou interessante, deixe uma ⭐ no repositório!
